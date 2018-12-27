@@ -1,3 +1,15 @@
+# Installation
+## Lights
+Plug the initial connector and into the 3-pin connector on the side of the device.  
+
+Append any additional strands you want.  If necessary, the Neopixel strand can be cut shorter.  To cut it shorter, turn the power off and use a slicing tool like diagonal cutters or scissors to cut in between the lights, then cover the loose end with tape to prevent shorting.  Changing the length of the strand from the default 50 lights will require changing the length setting.  
+
+## Power
+Connect a 12V power source to the barrel jack port on the side of the device.  
+## Audio
+If you wish to use the device as an audio visualizer, use a splitter to connect the audio output from your audio source to both your typical speaker device and the visualizer device.  
+
+
 # Modes
 The device has multiple display modes. To change modes, press the "M" button.
 
